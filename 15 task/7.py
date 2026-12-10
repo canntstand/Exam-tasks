@@ -19,4 +19,5 @@ for x in range(1 * 2, 10000 * 2):
 
 print(A)
 from math import floor, ceil
+
 print(ceil(max(A)) - floor(min(A)))
